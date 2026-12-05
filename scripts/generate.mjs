@@ -190,68 +190,90 @@ function simulateSnake(cols, rows, foodCells, { startLength = 3, growth = 1, max
   for (let i = 0; i < startLength; i++) snake.push(idx(Math.max(0, startLength - 1 - i), startRow));
   food.forEach((f) => snake.includes(f) && food.delete(f));
 
-  const blocked = () => new Set(snake.slice(0, Math.max(0, snake.length - 1)));
-
-  function stepTowardFood() {
-    const head = snake[0], walls = blocked();
-    const prev = new Map(), seen = new Set([head]);
-    let frontier = [head];
+  // Shortest path from `from` to any cell in `goals`, avoiding `walls`. Returns the cells after `from`.
+  function bfs(from, goals, walls) {
+    const prev = new Map([[from, -1]]);
+    let frontier = [from];
     while (frontier.length) {
       const next = [];
       for (const cell of frontier)
         for (const n of neighbours(cell)) {
-          if (seen.has(n) || walls.has(n)) continue;
-          seen.add(n);
+          if (prev.has(n) || (walls.has(n) && !goals.has(n))) continue;
           prev.set(n, cell);
-          if (food.has(n)) {
-            let at = n;
-            while (prev.get(at) !== head) at = prev.get(at);
-            return at;
+          if (goals.has(n)) {
+            const path = [];
+            for (let at = n; at !== from; at = prev.get(at)) path.unshift(at);
+            return path;
           }
           next.push(n);
         }
       frontier = next;
     }
-    return -1;
+    return null;
   }
-
+  // After following `path` (eating at its end), can the head still reach the tail?
+  function safeAfter(path) {
+    let body = [...snake];
+    path.forEach((cell, i) => {
+      body.unshift(cell);
+      if (i === path.length - 1 && food.has(cell)) {
+        for (let g = 1; g < Math.max(1, growth); g++) body.push(body[body.length - 1]);
+        if (body.length > maxLength) body.length = maxLength;
+      } else body.pop();
+    });
+    if (body.length < 3) return true;
+    const tail = body[body.length - 1];
+    return !!bfs(body[0], new Set([tail]), new Set(body.slice(0, -1)));
+  }
+  const walls = () => new Set(snake.slice(0, -1));
   function room(from) {
-    const walls = blocked(), seen = new Set([from]);
+    const w = walls(), seen = new Set([from]);
     let frontier = [from], count = 0;
     while (frontier.length) {
       const next = [];
       for (const cell of frontier) {
         count++;
-        for (const n of neighbours(cell)) if (!seen.has(n) && !walls.has(n)) (seen.add(n), next.push(n));
+        for (const n of neighbours(cell)) if (!seen.has(n) && !w.has(n)) (seen.add(n), next.push(n));
       }
       frontier = next;
     }
     return count;
   }
+  function nextMove(desperate) {
+    const head = snake[0], w = walls();
+    // 1. Shortest path to food, if the snake can still reach its tail afterwards.
+    const toFood = bfs(head, food, w);
+    if (toFood && (desperate || safeAfter(toFood))) return toFood[0];
+    // 2. Otherwise stall safely: the free neighbour farthest from food that still reaches the tail.
+    const tail = snake[snake.length - 1];
+    let best = -1, bestScore = -Infinity;
+    for (const n of neighbours(head)) {
+      if (w.has(n) && n !== tail) continue;
+      if (food.has(n) && !safeAfter([n])) continue;
+      const okTail = safeAfter([n]);
+      const d = (bfs(n, food, w) || []).length;
+      const score = (okTail ? 1e6 : 0) + room(n) * 100 + d;
+      if (score > bestScore) (bestScore = score, best = n);
+    }
+    return best >= 0 ? best : toFood ? toFood[0] : -1;
+  }
 
   const frames = [{ body: [...snake], eaten: null }];
+  let sinceMeal = 0;
   for (let s = 0; s < maxSteps && food.size; s++) {
-    let target = stepTowardFood();
-    if (target < 0) {
-      let best = -1, bestRoom = -1;
-      const walls = blocked();
-      for (const n of neighbours(snake[0])) {
-        if (walls.has(n)) continue;
-        const space = room(n);
-        if (space > bestRoom) (bestRoom = space, best = n);
-      }
-      target = best;
-    }
+    // Circling without eating for too long means no safe route exists: take the risk.
+    const target = nextMove(sinceMeal > cols * rows);
     if (target < 0) break; // trapped: death blink ends the loop
     snake.unshift(target);
     let eaten = null;
     if (food.has(target)) {
       eaten = target;
       food.delete(target);
+      sinceMeal = 0;
       const tail = snake[snake.length - 1];
       for (let i = 1; i < Math.max(1, growth); i++) snake.push(tail);
       if (snake.length > maxLength) snake.length = maxLength;
-    } else snake.pop();
+    } else (snake.pop(), sinceMeal++);
     frames.push({ body: [...snake], eaten });
   }
   return { frames, colOf, rowOf };
