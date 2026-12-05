@@ -747,12 +747,8 @@ const CONTENT = {
     ],
   },
   work: [
-    { name: "supabase-rb", tag: "Ruby", value: "Idiomatic **Ruby SDK for Supabase**: Auth, PostgREST, Realtime." },
-    { name: "libsql", tag: "C", value: "The **open-contribution fork** of SQLite." },
-    { name: "swift-supabase-auth-http", tag: "Swift", value: "Supabase Auth client **generated from OpenAPI**." },
-    { name: "Replay", tag: "Swift", value: "HTTP **recording and playback** built on HAR fixtures." },
-    { name: "TUSKit", tag: "Swift", value: "The **tus resumable-upload** client for iOS." },
-    { name: "product-sample-supabase-swift", tag: "Swift", value: "SwiftUI sample of **Supabase best practice**." },
+    { name: "agentn-unified-agents", tag: "Python", value: "One **manager for local AI coding agents**, one-line install." },
+    { name: "inspect_ai", tag: "Merged", value: "Docs fix to the **UK AI Security Institute's** eval framework." },
   ],
   stack: {
     label: "Stack",

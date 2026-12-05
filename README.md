@@ -56,48 +56,20 @@ Every contribution day is food. The snake finds the nearest one by breadth-first
 
 <br/>
 
-### Libraries *other people build on.*
+### Things *I build and fix.*
 
-<a href="https://github.com/ganeshadhikarisrinivas/supabase-rb">
+<a href="https://github.com/ganeshadhikarisrinivas/agentn-unified-agents">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/work-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/work-1-light.svg" />
-  <img src="./assets/work-1-dark.svg" width="100%" alt="supabase-rb" />
+  <img src="./assets/work-1-dark.svg" width="100%" alt="agentn-unified-agents" />
 </picture>
 </a>
-<a href="https://github.com/ganeshadhikarisrinivas/libsql">
+<a href="https://github.com/UKGovernmentBEIS/inspect_ai/pull/6982">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/work-2-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/work-2-light.svg" />
-  <img src="./assets/work-2-dark.svg" width="100%" alt="libsql" />
-</picture>
-</a>
-<a href="https://github.com/ganeshadhikarisrinivas/swift-supabase-auth-http">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-3-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/work-3-light.svg" />
-  <img src="./assets/work-3-dark.svg" width="100%" alt="swift-supabase-auth-http" />
-</picture>
-</a>
-<a href="https://github.com/ganeshadhikarisrinivas/Replay">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-4-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/work-4-light.svg" />
-  <img src="./assets/work-4-dark.svg" width="100%" alt="Replay" />
-</picture>
-</a>
-<a href="https://github.com/ganeshadhikarisrinivas/TUSKit">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-5-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/work-5-light.svg" />
-  <img src="./assets/work-5-dark.svg" width="100%" alt="TUSKit" />
-</picture>
-</a>
-<a href="https://github.com/ganeshadhikarisrinivas/product-sample-supabase-swift">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-6-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/work-6-light.svg" />
-  <img src="./assets/work-6-dark.svg" width="100%" alt="product-sample-supabase-swift" />
+  <img src="./assets/work-2-dark.svg" width="100%" alt="inspect_ai pull request 6982" />
 </picture>
 </a>
 
