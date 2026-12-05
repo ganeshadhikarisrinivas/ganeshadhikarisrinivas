@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="Ganesh Adhikari Srinivas: senior software engineer and architect">
+<defs>
+<radialGradient id="g" cx="50%" cy="46%" r="60%"><stop offset="0" stop-color="rgba(31,143,158,0.12)"/><stop offset="1" stop-color="#FAF9F6" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="rgba(10,10,12,0.09)" stroke-width=".6"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<mask id="m"><rect width="880" height="300" fill="url(#fade)"/></mask>
+</defs>
+<style>
+.pill{font:400 11.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#68686F}
+.tk{fill:#0A0A0C;opacity:0;animation:tk 12s infinite}
+@keyframes tk{0%{opacity:0}3%,22%{opacity:1}25%,100%{opacity:0}}
+.lead{font:italic 400 21px 'Instrument Serif', 'Iowan Old Style', Georgia, 'Times New Roman', serif;fill:#68686F}
+.word{font:600 64px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#0A0A0C;letter-spacing:-.045em}
+.wi{font:italic 400 66px 'Instrument Serif', 'Iowan Old Style', Georgia, 'Times New Roman', serif;fill:#0A0A0C}
+.rule{font:500 10px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#68686F;letter-spacing:.16em}
+.dot{animation:pulse 2s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.up{animation:up 1s cubic-bezier(.16,1,.3,1) both}.d1{animation-delay:.12s}.d2{animation-delay:.24s}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.tk,.dot,.up{animation:none}.tk{opacity:0}.tk:first-of-type{opacity:1}}
+</style>
+<rect width="880" height="300" rx="16" fill="#FAF9F6"/>
+<rect width="880" height="300" rx="16" fill="url(#grid)" mask="url(#m)"/>
+<rect width="880" height="300" rx="16" fill="url(#g)"/>
+<rect x=".5" y=".5" width="879" height="299" rx="15.5" fill="none" stroke="rgba(10,10,12,0.09)"/>
+<g class="up">
+<rect x="270" y="28" width="340" height="28" rx="14" fill="rgba(10,10,12,0.03)" stroke="rgba(10,10,12,0.09)"/>
+<circle class="dot" cx="288" cy="42" r="3" fill="#1F8F9E"/>
+<text x="298" y="47" class="pill">f(engineer)</text>
+<text x="400" y="47" class="pill" opacity=".35">·</text>
+<text x="418" y="47" class="pill tk" style="animation-delay:0s">n = distributed systems</text><text x="418" y="47" class="pill tk" style="animation-delay:3s">n = client SDKs</text><text x="418" y="47" class="pill tk" style="animation-delay:6s">n = developer tooling</text><text x="418" y="47" class="pill tk" style="animation-delay:9s">n = cloud pipelines</text>
+</g>
+<text x="440" y="112" class="lead up d1" text-anchor="middle">Resilient systems. Shipped since 2012.</text>
+<text x="440" y="184" text-anchor="middle" class="up d1"><tspan class="word">Ganesh</tspan><tspan class="wi" dx="14">Adhikari Srinivas</tspan></text>
+<text x="440" y="222" class="pill up d2" text-anchor="middle">SENIOR SOFTWARE ENGINEER · ARCHITECT · OPEN-SOURCE SYSTEM BUILDER</text>
+<line x1="48" x2="832" y1="252" y2="252" stroke="rgba(10,10,12,0.09)"/>
+<text x="48" y="276" class="rule">@GANESHADHIKARISRINIVAS</text>
+<text x="832" y="276" class="rule" text-anchor="end">READ THE PROFILE ↓</text>
+</svg>

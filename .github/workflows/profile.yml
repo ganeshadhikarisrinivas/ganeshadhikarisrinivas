@@ -1,0 +1,38 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # daily, 03:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ["scripts/**", ".github/workflows/profile.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate snake, overview and insights SVGs
+        env:
+          # Optional repo secret PROFILE_TOKEN (classic PAT, read:user) adds private contributions.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+        run: node scripts/generate.mjs
+      - name: Commit if anything changed
+        run: |
+          git config user.name "Ganesh Adhikari Srinivas"
+          git config user.email "ganeshsrinivas@icloud.com"
+          git add assets
+          git diff --cached --quiet || git commit -m "chore: refresh profile assets [skip ci]"
+          git push

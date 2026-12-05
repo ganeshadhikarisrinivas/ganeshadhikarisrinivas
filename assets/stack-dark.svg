@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="219" viewBox="0 0 880 219">
+<defs>
+<radialGradient id="cg" gradientUnits="userSpaceOnUse" cx="840" cy="-60" r="360"><stop offset="0" stop-color="rgba(124,220,228,0.16)"/><stop offset="1" stop-color="rgba(124,220,228,0.16)" stop-opacity="0"/></radialGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="rgba(124,220,228,0.55)" stop-opacity="0"/><stop offset=".5" stop-color="rgba(124,220,228,0.55)"/><stop offset="1" stop-color="rgba(124,220,228,0.55)" stop-opacity="0"/></linearGradient>
+<clipPath id="cc"><rect width="880" height="219" rx="16"/></clipPath>
+</defs>
+<style>
+.cl{font:600 11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;letter-spacing:.1em;fill:#7CDCE4}
+.ct{font:600 10.5px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;letter-spacing:.06em;fill:#7CDCE4;opacity:.8}
+.ci{font:600 11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#4A4A52;font-variant-numeric:tabular-nums}
+.ck{font:600 12.5px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#F5F5F7}
+.cv{font:400 13.5px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#9A9AA3}
+.cm{font:500 11px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#9A9AA3}
+.shine{animation:sweep 6s cubic-bezier(.45,0,.2,1) infinite}
+@keyframes sweep{0%{transform:translateX(-880px)}60%,100%{transform:translateX(880px)}}
+@media (prefers-reduced-motion: reduce){.shine{animation:none;opacity:0}}
+</style>
+<g clip-path="url(#cc)">
+<rect width="880" height="219" fill="#0C0C0E"/>
+<rect width="880" height="219" fill="url(#cg)"/>
+<rect class="shine" x="0" y="0" width="880" height="1" fill="url(#sh)"/>
+</g>
+<rect x=".5" y=".5" width="879" height="218" rx="15.5" fill="none" stroke="rgba(255,255,255,0.06)"/>
+<text x="28" y="34" class="cl">STACK</text><text x="852" y="34" class="ct" text-anchor="end">TOOLS OF THE TRADE</text><text x="28" y="68" class="ci">01</text><text x="66" y="68" class="ck">Languages</text><text x="228" y="68" class="cv"><tspan fill="#F5F5F7" font-weight="500">TypeScript </tspan><tspan>· </tspan><tspan>JavaScript </tspan><tspan>· </tspan><tspan fill="#F5F5F7" font-weight="500">Swift </tspan><tspan>· </tspan><tspan fill="#F5F5F7" font-weight="500">Ruby </tspan><tspan>· </tspan><tspan>Python </tspan><tspan>· </tspan><tspan>Java </tspan><tspan>· </tspan><tspan>C++ </tspan><tspan>· </tspan><tspan>C</tspan></text><text x="28" y="99" class="ci">02</text><text x="66" y="99" class="ck">Backend</text><text x="228" y="99" class="cv"><tspan fill="#F5F5F7" font-weight="500">Node.js </tspan><tspan>· </tspan><tspan>Spring </tspan><tspan>Boot </tspan><tspan>· </tspan><tspan>Express </tspan><tspan>· </tspan><tspan fill="#F5F5F7" font-weight="500">Rails </tspan><tspan>· </tspan><tspan>Django</tspan></text><text x="28" y="130" class="ci">03</text><text x="66" y="130" class="ck">Frontend &amp; mobile</text><text x="228" y="130" class="cv"><tspan fill="#F5F5F7" font-weight="500">React </tspan><tspan>· </tspan><tspan>React </tspan><tspan>Native </tspan><tspan>· </tspan><tspan>Angular </tspan><tspan>· </tspan><tspan fill="#F5F5F7" font-weight="500">SwiftUI </tspan><tspan>· </tspan><tspan>Tailwind </tspan><tspan>CSS</tspan></text><text x="28" y="161" class="ci">04</text><text x="66" y="161" class="ck">Data</text><text x="228" y="161" class="cv"><tspan fill="#F5F5F7" font-weight="500">PostgreSQL </tspan><tspan>· </tspan><tspan>MySQL </tspan><tspan>· </tspan><tspan>MongoDB </tspan><tspan>· </tspan><tspan fill="#F5F5F7" font-weight="500">SQLite </tspan><tspan>· </tspan><tspan>Redis </tspan><tspan>· </tspan><tspan fill="#F5F5F7" font-weight="500">Supabase</tspan></text><text x="28" y="192" class="ci">05</text><text x="66" y="192" class="ck">Infrastructure</text><text x="228" y="192" class="cv"><tspan fill="#F5F5F7" font-weight="500">Docker </tspan><tspan>· </tspan><tspan fill="#F5F5F7" font-weight="500">GitHub </tspan><tspan fill="#F5F5F7" font-weight="500">Actions </tspan><tspan>· </tspan><tspan>Linux </tspan><tspan>· </tspan><tspan>Git</tspan></text>
+</svg>

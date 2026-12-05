@@ -1,0 +1,142 @@
+{
+  "login": "ganeshadhikarisrinivas",
+  "name": "Ganesh Adhikari Srinivas",
+  "createdAt": "2012-06-04T16:47:35Z",
+  "followers": 0,
+  "contributedTo": 1,
+  "repoCount": 40,
+  "firstRepo": {
+    "name": "quantum-risk-llm",
+    "createdAt": "2012-06-04T19:21:34Z"
+  },
+  "stars": 38,
+  "forks": 0,
+  "totals": {
+    "commits": 254,
+    "issues": 2,
+    "prs": 4,
+    "reviews": 0,
+    "repos": 37,
+    "private": 1,
+    "all": 298
+  },
+  "weeks": 53,
+  "languages": [
+    {
+      "name": "C",
+      "color": "#555555",
+      "size": 46898583
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "size": 36899418
+    },
+    {
+      "name": "C++",
+      "color": "#f34b7d",
+      "size": 25000267
+    },
+    {
+      "name": "Rust",
+      "color": "#dea584",
+      "size": 4210062
+    },
+    {
+      "name": "Swift",
+      "color": "#F05138",
+      "size": 3336251
+    },
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "size": 1143127
+    },
+    {
+      "name": "Tcl",
+      "color": "#e4cc98",
+      "size": 1007181
+    },
+    {
+      "name": "Shell",
+      "color": "#89e051",
+      "size": 829070
+    },
+    {
+      "name": "HTML",
+      "color": "#e34c26",
+      "size": 805679
+    },
+    {
+      "name": "Java",
+      "color": "#b07219",
+      "size": 674569
+    },
+    {
+      "name": "Assembly",
+      "color": "#6E4C13",
+      "size": 648463
+    },
+    {
+      "name": "Ruby",
+      "color": "#701516",
+      "size": 447690
+    },
+    {
+      "name": "Makefile",
+      "color": "#427819",
+      "size": 313450
+    },
+    {
+      "name": "M4",
+      "color": "#888",
+      "size": 293372
+    },
+    {
+      "name": "TeX",
+      "color": "#3D6117",
+      "size": 182934
+    },
+    {
+      "name": "Yacc",
+      "color": "#4B6C4B",
+      "size": 143819
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "size": 113819
+    },
+    {
+      "name": "CMake",
+      "color": "#DA3434",
+      "size": 74921
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "size": 37491
+    },
+    {
+      "name": "Perl",
+      "color": "#0298c3",
+      "size": 33696
+    },
+    {
+      "name": "Dockerfile",
+      "color": "#384d54",
+      "size": 5648
+    },
+    {
+      "name": "Jupyter Notebook",
+      "color": "#DA5B0B",
+      "size": 392
+    },
+    {
+      "name": "Vim Script",
+      "color": "#199f4b",
+      "size": 315
+    }
+  ],
+  "generatedAt": "2026-12-05T03:23:06.835Z"
+}

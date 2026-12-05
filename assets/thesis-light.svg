@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="188" viewBox="0 0 880 188">
+<defs>
+<radialGradient id="cg" gradientUnits="userSpaceOnUse" cx="840" cy="-60" r="360"><stop offset="0" stop-color="rgba(124,220,228,0.22)"/><stop offset="1" stop-color="rgba(124,220,228,0.22)" stop-opacity="0"/></radialGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="rgba(31,143,158,0.45)" stop-opacity="0"/><stop offset=".5" stop-color="rgba(31,143,158,0.45)"/><stop offset="1" stop-color="rgba(31,143,158,0.45)" stop-opacity="0"/></linearGradient>
+<clipPath id="cc"><rect width="880" height="188" rx="16"/></clipPath>
+</defs>
+<style>
+.cl{font:600 11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;letter-spacing:.1em;fill:#1F8F9E}
+.ct{font:600 10.5px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;letter-spacing:.06em;fill:#1F8F9E;opacity:.8}
+.ci{font:600 11px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#C8C8C8;font-variant-numeric:tabular-nums}
+.ck{font:600 12.5px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#111111}
+.cv{font:400 13.5px Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;fill:#6B6B73}
+.cm{font:500 11px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;fill:#6B6B73}
+.shine{animation:sweep 6s cubic-bezier(.45,0,.2,1) infinite}
+@keyframes sweep{0%{transform:translateX(-880px)}60%,100%{transform:translateX(880px)}}
+@media (prefers-reduced-motion: reduce){.shine{animation:none;opacity:0}}
+</style>
+<g clip-path="url(#cc)">
+<rect width="880" height="188" fill="#FFFFFF"/>
+<rect width="880" height="188" fill="url(#cg)"/>
+<rect class="shine" x="0" y="0" width="880" height="1" fill="url(#sh)"/>
+</g>
+<rect x=".5" y=".5" width="879" height="187" rx="15.5" fill="none" stroke="rgba(10,10,12,0.06)"/>
+<text x="28" y="34" class="cl">WHAT I DO</text><text x="852" y="34" class="ct" text-anchor="end">SINCE 2012</text><text x="28" y="68" class="ci">01</text><text x="66" y="68" class="ck">Architecture</text><text x="228" y="68" class="cv"><tspan>Service </tspan><tspan>boundaries, </tspan><tspan>data </tspan><tspan>models </tspan><tspan>and </tspan><tspan fill="#111111" font-weight="500">failure </tspan><tspan fill="#111111" font-weight="500">modes </tspan><tspan>designed </tspan><tspan>before </tspan><tspan>the </tspan><tspan>first </tspan><tspan>line </tspan><tspan>ships.</tspan></text><text x="28" y="99" class="ci">02</text><text x="66" y="99" class="ck">SDKs &amp; tooling</text><text x="228" y="99" class="cv"><tspan>Idiomatic </tspan><tspan>clients </tspan><tspan>in </tspan><tspan fill="#111111" font-weight="500">Swift</tspan><tspan>, </tspan><tspan fill="#111111" font-weight="500">Ruby </tspan><tspan>and </tspan><tspan fill="#111111" font-weight="500">TypeScript</tspan><tspan>, </tspan><tspan>so </tspan><tspan>a </tspan><tspan>platform </tspan><tspan>feels </tspan><tspan>native </tspan><tspan>in </tspan><tspan>every </tspan><tspan>stack.</tspan></text><text x="28" y="130" class="ci">03</text><text x="66" y="130" class="ck">Performance</text><text x="228" y="130" class="cv"><tspan>Profiling, </tspan><tspan fill="#111111" font-weight="500">microservice </tspan><tspan fill="#111111" font-weight="500">orchestration </tspan><tspan>and </tspan><tspan>deployments </tspan><tspan>that </tspan><tspan>hold </tspan><tspan>up </tspan><tspan>when </tspan><tspan>traffic </tspan><tspan>compounds.</tspan></text><text x="28" y="161" class="ci">04</text><text x="66" y="161" class="ck">Distributed systems</text><text x="228" y="161" class="cv"><tspan>Backend </tspan><tspan>APIs </tspan><tspan>and </tspan><tspan fill="#111111" font-weight="500">cloud-native </tspan><tspan fill="#111111" font-weight="500">pipelines </tspan><tspan>that </tspan><tspan>stay </tspan><tspan>fast </tspan><tspan>and </tspan><tspan>boring </tspan><tspan>under </tspan><tspan>load.</tspan></text>
+</svg>
